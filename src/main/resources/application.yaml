@@ -1,0 +1,8 @@
+quarkus:
+  freemarker:
+    includes: '**/*.ftl'
+  container-image:
+    registry: devtribe.internal
+    group: devtribe
+    name: aot-demo-invoice-generator-quarkus
+    tag: 1.0.0

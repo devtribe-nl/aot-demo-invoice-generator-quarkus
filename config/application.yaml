@@ -1,0 +1,17 @@
+mp:
+  messaging:
+    incoming:
+      invoice:
+        connector: smallrye-rabbitmq
+        exchange:
+          declare: false
+        queue:
+          name: invoice-quarkus
+          declare: false
+    outgoing:
+      communication:
+        connector: smallrye-rabbitmq
+        exchange:
+          name: communication
+          type: direct
+          declare: false
