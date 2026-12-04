@@ -2,6 +2,8 @@ quarkus:
   freemarker:
     includes: '**/*.ftl'
   container-image:
+    labels:
+      "org.opencontainers.image.source": https://github.com/devtribe-nl/aot-demo-invoice-generator-quarkus
     registry: devtribe.internal
     group: devtribe
     name: aot-demo-invoice-generator-quarkus
